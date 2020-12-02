@@ -17,4 +17,12 @@ As a result of this, the things within the CHAOSS community were not standardize
 So taking above thing into consideration, I developed the [CHAOSS Community-wide handbook](https://handbook.chaoss.community/) :notebook: which serve as an instruction manual for existing and new community members on how to get work done in the CHAOSS project. This project involves a creative component of collecting and organizing content for the handbook as well as a technical component of defining how to represent the handbook.
 
 ## Project Deliverables
-I proposed various things within my project. This was my Work Timeline  which I used to complete the various tasks in a specific time period.
+I proposed various things within my project. This was my Work Timeline  which I used to complete the various tasks in a specified time period.
+
+| Goals | Comments | Completed |
+| :---: | :------: | :-------: |
+| [CHAOSS community Values](https://handbook.chaoss.community/community-handbook/about/values) | I wrote about different values that CHAOSS should live on and discussed the community. It was a good research though since from the start of the project. | :heavy_check_mark: |
+| [Roadmap](https://handbook.chaoss.community/community-handbook/about/roadmap) | I drafted the roadmap of metrics, metric release, software release, and working groups. | :heavy_check_mark: |
+| [Roles and Responsibilities](https://handbook.chaoss.community/community-handbook/about/roles-and-responsibilities) | This section includes the different roles and responsibilities for "Repository Maintainer", "CHAOSScon Organizing committee Member", "CHAOSS Governing Board Member", "CHAOSS Board Co-Lead", "CHAOSS Metrics Release Collaborator", "Editor of CHAOSSweekly", "Mailing list moderator", "Twitter Manager", "Code of Conduct Enforcement Team Member", "Mentor (e.g., GSoC or Outreachy)", "Contributor", and "New Member" | :heavy_check_mark: |
+| [Community Guidelines](https://handbook.chaoss.community/community-handbook/about/community-guidelines) | This section includes the general ethics one needs to follow while contributing towards the community. | :heavy_check_mark: |
+| [Path to Leaderships](https://handbook.chaoss.community/community-handbook/about/path-to-leadership) | This includes various processes and requirements for different leaderships like Technical, Governance, and Operational leadership. |  :heavy_check_mark: |
