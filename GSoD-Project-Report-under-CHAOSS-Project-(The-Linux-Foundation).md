@@ -6,4 +6,12 @@ Projects were expected to be completed within 3 months, largely. A few projects,
 
 I worked with [CHAOSS project](https://chaoss.community/) under [The Linux Foundation](https://www.linuxfoundation.org/)
 
- 📆 `August 6, 2020` to `December 5, 2020
+ 📆 `August 6, 2020` to `December 5, 2020`
+
+## About the Project
+
+Working groups within the CHAOSS community had developed their own ways of working and documented their disparate processes to varying degrees.
+Working Groups includes Common Metrics WG, Diversity & Inclusion WG, Evolution, Risk, and Value working groups which had set up their own participating and working ways and adapted different ways of communication and work culture. These working groups in accordance with metrics had different focus areas and backgrounds which works for appropriate metrics lead various researches and development under respective working groups category and know the right pathway to lead various researches and development under respective categories but the processes for newcomers and existing contributors were not known that how to participate or take the right path for respective workings.
+As a result of this, the things within the CHAOSS community were not standardized. :monocle_face: Therefore to know the right process and basic fundamentals of the work culture across the community, the goal of the community handbook was to centralize critical information and standardize parts of it across the CHAOSS project. The critical information and standardization parts majorly focused on the processes that CHAOSS uses so that CHAOSS have the agreement of how community accomplishes work, How newcomers can participate and follow the fundamentals of the community and what processes and pathway newcomers or existing members have to follow for availing the leadership within the CHAOSS community. 
+
+So taking above thing into consideration, I developed the [CHAOSS Community-wide handbook](https://handbook.chaoss.community/) :notebook: which serve as an instruction manual for existing and new community members on how to get work done in the CHAOSS project. This project involves a creative component of collecting and organizing content for the handbook as well as a technical component of defining how to represent the handbook.
