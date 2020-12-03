@@ -38,3 +38,6 @@ I proposed various things within my project. This was my Work Timeline  which I 
 | [Design](https://handbook.chaoss.community/community-handbook/contributing/design) | This section includes the design contribution guide with all detailed information abut technicalities and requirements needed for contribution. It also includes the CHAO visual identity and workflow to follow for design contribution |  :heavy_check_mark: |
 | [Outreach](https://handbook.chaoss.community/community-handbook/contributing/outreach) | This includes the detailed information on how to contribute in marketing or outreach of the CHAOSS community. |  :heavy_check_mark: |
 | [Mentorships](https://handbook.chaoss.community/community-handbook/mentorships) | This includes the mentorship detaile where CHAOSS has been participating since long (GSoC, GSoD, and Outreachy). It also includes the roles and responsibilities for students as well as mentors participating in these programs with CHAOSS community. |  :heavy_check_mark: |
+
+## Project Planning and Maintenance
+I am a methodical person who loves to structure and organize the things and as a result during my 3 months project I maintained one repository named as [jaskiratsingh2000 / Google-Season-of-Docs](https://github.com/jaskiratsingh2000/Google-Season-of-Docs) which I used as to track my whole progress. 
