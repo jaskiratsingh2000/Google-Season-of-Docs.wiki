@@ -71,5 +71,6 @@ It was really fun working on this project as got to learn about many things whil
 
 <img src="https://github.com/jaskiratsingh2000/Google-Season-of-Docs/blob/master/Assets/Pic_with_Georg.PNG" width="400"> <img src="https://github.com/jaskiratsingh2000/Google-Season-of-Docs/blob/master/Assets/Pic_with_Dawn.png" width="400"> <img src="https://github.com/jaskiratsingh2000/Google-Season-of-Docs/blob/master/Assets/Pic_with_Daniel.png" width="400"> <img src="https://github.com/jaskiratsingh2000/Google-Season-of-Docs/blob/master/Assets/Pic_with_Luis.png" width="400"> <img src="https://github.com/jaskiratsingh2000/Google-Season-of-Docs/blob/master/Assets/pic_with_Kate.png" width="400">
 
-These are some of the screenshots from the GitBook platform where the community handbook exists
-<img src="https://github.com/jaskiratsingh2000/Google-Season-of-Docs/blob/master/Assets/CHAOSS.PNG" width="600">
+`These are some of the screenshots from the GitBook platform where the community handbook exists.`
+
+<img src="https://github.com/jaskiratsingh2000/Google-Season-of-Docs/blob/master/Assets/CHAOSS.PNG" width="600"> <img src="https://github.com/jaskiratsingh2000/Google-Season-of-Docs/blob/master/Assets/CHAOSS_Screenshot_2.PNG" width="600"> <img src="https://github.com/jaskiratsingh2000/Google-Season-of-Docs/blob/master/Assets/CHAOSS_Screenshot_3.PNG" width="600"> <img src="https://github.com/jaskiratsingh2000/Google-Season-of-Docs/blob/master/Assets/CHAOSS_Screenshot_4.PNG" width="600">
