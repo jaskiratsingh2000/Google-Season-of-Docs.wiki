@@ -73,4 +73,4 @@ It was really fun working on this project as got to learn about many things whil
 
 `These are some of the screenshots from the GitBook platform where the community handbook exists.`
 
-<img src="https://github.com/jaskiratsingh2000/Google-Season-of-Docs/blob/master/Assets/CHAOSS.PNG" width="450"> <img src="https://github.com/jaskiratsingh2000/Google-Season-of-Docs/blob/master/Assets/CHAOSS_Screenshot_2.PNG" width="450"> <img src="https://github.com/jaskiratsingh2000/Google-Season-of-Docs/blob/master/Assets/CHAOSS_Screenshot_3.PNG" width="450"> <img src="https://github.com/jaskiratsingh2000/Google-Season-of-Docs/blob/master/Assets/CHAOSS_Screenshot_4.PNG" width="450">
+<img src="https://github.com/jaskiratsingh2000/Google-Season-of-Docs/blob/master/Assets/CHAOSS.PNG" width="400"> <img src="https://github.com/jaskiratsingh2000/Google-Season-of-Docs/blob/master/Assets/CHAOSS_Screenshot_2.PNG" width="400"> <img src="https://github.com/jaskiratsingh2000/Google-Season-of-Docs/blob/master/Assets/CHAOSS_Screenshot_3.PNG" width="400"> <img src="https://github.com/jaskiratsingh2000/Google-Season-of-Docs/blob/master/Assets/CHAOSS_Screenshot_4.PNG" width="400">
