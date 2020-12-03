@@ -40,4 +40,6 @@ I proposed various things within my project. This was my Work Timeline  which I 
 | [Mentorships](https://handbook.chaoss.community/community-handbook/mentorships) | This includes the mentorship detaile where CHAOSS has been participating since long (GSoC, GSoD, and Outreachy). It also includes the roles and responsibilities for students as well as mentors participating in these programs with CHAOSS community. |  :heavy_check_mark: |
 
 ## Project Planning and Maintenance
-I am a methodical person who loves to structure and organize the things and as a result during my 3 months project I maintained one repository named as [jaskiratsingh2000 / Google-Season-of-Docs](https://github.com/jaskiratsingh2000/Google-Season-of-Docs) which I used as to track my whole progress. 
+I am a methodical person who loves to structure and organize the things and as a result during my 3 months project I maintained one repository named as [jaskiratsingh2000 / Google-Season-of-Docs](https://github.com/jaskiratsingh2000/Google-Season-of-Docs) which I used as to track my whole progress.
+
+I used to meet within the GSoD office hours with my mentors and co-writer every Thursday of a week where we used to discuss upon various obstacles, new additions, and feedback towards the project. [So all the logs of the meeting can be found here.](https://github.com/jaskiratsingh2000/Google-Season-of-Docs/tree/master/Meetings%20-%20GSoD%20Office%20Hours)
