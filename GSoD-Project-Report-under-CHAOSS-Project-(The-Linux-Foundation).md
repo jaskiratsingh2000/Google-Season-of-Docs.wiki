@@ -67,5 +67,9 @@ I maintained the series of things in order to keep others updated about my proje
 
 ## Project Glimpse
 It was really fun working on this project as got to learn about many things while researching around various sections that were required to be written. The most enjoyable part for me was to know about the CHAOSS History. I interviewed **Kate Stewart (Sr. Director of Strategic Programs, The Linux Foundation), Dawn Foster (Director of Open Source Community Strategy, VMware), Georg Link (Director of Sales, Bitergia and Co-Founder CHAOSS), Daniel Izquierdo Cortázar, (Co-Founder of Bitergia), and Luis Cañas Díaz (Co-Founder of Bitergia)**
+`Below are the snapshots that I took after every interview.`
 
-![Pic of Jaskirat Singh and Georg Link](https://drive.google.com/file/d/1nsx0jTeQYmXM-MvJfhllDCeP6qpPQPDX/view?usp=sharing)
+<img src="https://github.com/jaskiratsingh2000/Google-Season-of-Docs/blob/master/Assets/Pic_with_Georg.PNG" width="400"> <img src="https://github.com/jaskiratsingh2000/Google-Season-of-Docs/blob/master/Assets/Pic_with_Dawn.png" width="400"> <img src="https://github.com/jaskiratsingh2000/Google-Season-of-Docs/blob/master/Assets/Pic_with_Daniel.png" width="400"> <img src="https://github.com/jaskiratsingh2000/Google-Season-of-Docs/blob/master/Assets/Pic_with_Luis.png" width="400"> <img src="https://github.com/jaskiratsingh2000/Google-Season-of-Docs/blob/master/Assets/pic_with_Kate.png" width="400">
+
+These are some of the screenshots from the GitBook platform where the community handbook exists
+<img src="https://github.com/jaskiratsingh2000/Google-Season-of-Docs/blob/master/Assets/CHAOSS.PNG" width="600">
