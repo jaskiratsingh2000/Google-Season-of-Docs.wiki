@@ -66,8 +66,9 @@ I maintained the series of things in order to keep others updated about my proje
 * Week 13 - Weekly Summary: [Weekly Report]() | Blog Post: [Google Season of Docs: CHAOSS Project under The Linux Foundation — Week 13](https://jaskiratsingh2000.medium.com/google-season-of-docs-chaoss-project-under-the-linux-foundation-week-13-54bb33d3b459)
 
 ## Analytics towards Project
-* Authored around **140 commits** on [chaoss/community-handbook](https://github.com/chaoss/community-handbook) repository. ([Commits can be found here](https://github.com/chaoss/community-handbook/commits?author=jaskiratsingh2000))'
-* Attended the 
+* :writing_hand: Authored around **140 commits** on [chaoss/community-handbook](https://github.com/chaoss/community-handbook) repository. ([Commits can be found here](https://github.com/chaoss/community-handbook/commits?author=jaskiratsingh2000))'
+* :calendar: Attended **13 Meetings** ([Checkout meetings logs here](https://github.com/jaskiratsingh2000/Google-Season-of-Docs/tree/master/Meetings%20-%20GSoD%20Office%20Hours))
+* :newspaper: Wrote **13 Blog Posts** ([All the blog posts can be found here](https://github.com/jaskiratsingh2000/Google-Season-of-Docs#weekly-updates))
 
 ## Project Glimpse
 It was really fun working on this project as got to learn about many things while researching around various sections that were required to be written. The most enjoyable part for me was to know about the CHAOSS History. I interviewed **Kate Stewart (Sr. Director of Strategic Programs, The Linux Foundation), Dawn Foster (Director of Open Source Community Strategy, VMware), Georg Link (Director of Sales, Bitergia and Co-Founder CHAOSS), Daniel Izquierdo Cortázar, (Co-Founder of Bitergia), and Luis Cañas Díaz (Co-Founder of Bitergia)**
