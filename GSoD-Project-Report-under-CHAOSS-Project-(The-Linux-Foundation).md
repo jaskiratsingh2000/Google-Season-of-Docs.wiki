@@ -16,6 +16,11 @@ As a result of this, the things within the CHAOSS community were not standardize
 
 So taking above thing into consideration, I developed the [CHAOSS Community-wide handbook](https://handbook.chaoss.community/) :notebook: which serve as an instruction manual for existing and new community members on how to get work done in the CHAOSS project. This project involves a creative component of collecting and organizing content for the handbook as well as a technical component of defining how to represent the handbook.
 
+## Project Mentors
+* [Georg J.P.link](https://github.com/GeorgLink)
+* [Matt Germonprez](https://github.com/germonprez)
+* [Armstrong Foundjem](https://github.com/foundjem)
+
 ## Project Deliverables
 I proposed various things within my project. This was my Work Timeline  which I used to complete the various tasks in a specified time period.
 
