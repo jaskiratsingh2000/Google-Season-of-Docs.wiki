@@ -84,3 +84,14 @@ It was really fun working on this project as got to learn about many things whil
 `These are some of the screenshots from the GitBook platform where the community handbook exists.`
 
 <img src="https://github.com/jaskiratsingh2000/Google-Season-of-Docs/blob/master/Assets/CHAOSS.PNG" width="400"> <img src="https://github.com/jaskiratsingh2000/Google-Season-of-Docs/blob/master/Assets/CHAOSS_Screenshot_2.PNG" width="400"> <img src="https://github.com/jaskiratsingh2000/Google-Season-of-Docs/blob/master/Assets/CHAOSS_Screenshot_3.PNG" width="400"> <img src="https://github.com/jaskiratsingh2000/Google-Season-of-Docs/blob/master/Assets/CHAOSS_Screenshot_4.PNG" width="400">
+
+## Footnote
+
+I am very much grateful :smiling_face_with_three_hearts: to the members of [CHAOSS project](https://chaoss.community/), [The Linux Foundation](https://www.linuxfoundation.org/), and [Google Season of Docs](https://developers.google.com/season-of-docs) team for the smooth and cooperative processes for various things through the 3 months. Special thanks to my mentors - [Georg J.P.link](https://github.com/GeorgLink), [Matt Germonprez](https://github.com/germonprez), and [Armstrong Foundjem](https://github.com/foundjem) for supporting me with new ideas, feedbacks, and improvements towards my project. It was really a great experience for me.
+
+### Learnings
+The past 3 months have been a valuable learning experience and these experiences will help me make successful future contributions to the open-source world.
+* Learned the various required researches in different domains
+* Embrace changes and be ready to adapt to newer opportunities in case you have to re-scope your original proposal.
+* When scoping time for the project, always allow time for roadblocks, setting up the work environment, and establishing communication channels with the community.
+* Be open-minded and flexible to use the tools and conventions that the community uses.
